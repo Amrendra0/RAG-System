@@ -148,3 +148,21 @@ have not yet been completed.
 
 Requirements are subject to team and mentor approval.
 
+## 14. Research Validation Plan
+
+The proposed system will be evaluated using the
+following research experiments:
+
+- Compare RAG and CAG using identical documents and questions.
+- Compare keyword, semantic and hybrid retrieval.
+- Evaluate different text chunking strategies.
+- Measure answer grounding and citation correctness.
+- Measure document processing and response latency.
+- Test questions whose answers are absent from the documents.
+- Verify user-level document access restrictions.
+
+The results will guide the final architecture and
+technology selection.
+
+All experiments are currently planned and have not
+yet been executed.
