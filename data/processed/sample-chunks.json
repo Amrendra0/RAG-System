@@ -1,0 +1,25 @@
+
+{
+  "document_id": "DOC001",
+  "file_name": "java-basics.pdf",
+  "processing_method": "manual research example",
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "chunk_id": "CH001",
+      "page_number": 1,
+      "section_title": "Inheritance",
+      "content": "Inheritance allows a child class to inherit accessible members from a parent class. Java uses the extends keyword for class inheritance.",
+      "bounding_box": null,
+      "embedding": null
+    },
+    {
+      "chunk_id": "CH002",
+      "page_number": 2,
+      "section_title": "Exception",
+      "content": "An exception is an event that disrupts the normal flow of program execution.",
+      "bounding_box": null,
+      "embedding": null
+    }
+  ]
+}
