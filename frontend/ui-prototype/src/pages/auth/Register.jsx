@@ -436,7 +436,8 @@ export default function Register() {
 
       </form>
 
-      {import.meta.env.DEV && (
+      {(import.meta.env.DEV ||
+        import.meta.env.VITE_DEMO_MODE === "true") && (
         <p className="mt-4 text-center text-xs text-slate-500">
           Mock environment. Use dummy credentials only.
         </p>

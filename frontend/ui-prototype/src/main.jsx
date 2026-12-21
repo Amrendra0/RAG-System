@@ -8,7 +8,9 @@ import App from "./App.jsx";
 import "./index.css";
 
 async function enableMocking() {
-  if (!import.meta.env.DEV) {
+  const demoMode = import.meta.env.VITE_DEMO_MODE === "true";
+
+  if (!import.meta.env.DEV && !demoMode) {
     return;
   }
 

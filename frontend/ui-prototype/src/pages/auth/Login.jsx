@@ -274,7 +274,8 @@ export default function Login() {
 
       {/* Demo Login - Development Only */}
 
-      {import.meta.env.DEV && (
+      {(import.meta.env.DEV ||
+        import.meta.env.VITE_DEMO_MODE === "true") && (
         <>
           <div className="my-8 flex items-center gap-4">
 
