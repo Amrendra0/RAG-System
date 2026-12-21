@@ -467,3 +467,65 @@ The production build and ESLint checks have passed.
 **Current Status:** Frontend foundation and mock
 authentication completed. Application development
 is in progress.
+
+
+## Frontend Deployment
+
+The IntelliStudy frontend has been successfully deployed
+on Vercel for public demonstration and project review.
+
+### Deployment Details
+
+| Property | Details |
+|---|---|
+| Hosting Platform | Vercel |
+| Project Name | intellistudy-demo |
+| Repository | Amrendra0/RAG-System |
+| Contribution Branch | amrendra/research |
+| Deployment Branch | main |
+| Framework | React + Vite |
+| Environment | Frontend Demo |
+| Deployment Status | Successful |
+
+**Live Application:** [IntelliStudy Demo](https://intellistudy-demo.vercel.app)
+
+### Completed Deployment Tasks
+
+- Configured environment-based demo mode.
+- Enabled mock APIs for the deployed frontend.
+- Configured demo account access.
+- Added Vercel build and routing configuration.
+- Tested the local production preview.
+- Committed and pushed deployment configuration.
+- Created and merged the pull request.
+- Successfully deployed the frontend on Vercel.
+- Verified live USER and ADMIN authentication.
+- Verified separate role-based dashboards.
+- Added the live application URL to GitHub.
+- Updated README with deployment details.
+
+### Live Deployment Verification
+
+| Test Case | Result |
+|---|---|
+| Vercel deployment | Successful |
+| Public website accessibility | Passed |
+| USER authentication | Passed |
+| ADMIN authentication | Passed |
+| USER dashboard rendering | Passed |
+| ADMIN dashboard rendering | Passed |
+| Account role identification | Passed |
+
+### Deployment Limitations
+
+- Authentication uses mock APIs.
+- Account data is stored locally in the browser.
+- Dashboard statistics are placeholders.
+- Backend authentication and authorization are pending.
+- Database integration is pending.
+- PDF processing and RAG functionality are pending.
+- Only fictional data should be used in the public demo.
+
+**Milestone Status:** Frontend demo deployment completed.
+
+---
