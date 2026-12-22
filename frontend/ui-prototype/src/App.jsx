@@ -16,6 +16,9 @@ import AdminDashboard from "./pages/admin/AdminDashboard";
 
 import ProtectedRoute from "./routes/ProtectedRoute";
 import ApiTesting from "./pages/dev/ApiTesting";
+import DashboardLayout from "./layouts/DashboardLayout";
+
+import Documents from "./pages/user/Documents";
 
 export default function App() {
   return (
@@ -40,8 +43,13 @@ export default function App() {
         </Route>
 
         {/* User routes */}
+
         <Route element={<ProtectedRoute allowedRoles={["USER"]} />}>
-          <Route path="/dashboard" element={<Dashboard />} />
+          <Route path="/dashboard" element={<DashboardLayout />}>
+          <Route index element={<Dashboard />} />
+          <Route path="documents" element={<Documents />} />
+          </Route>
+
         </Route>
 
         {/* Admin routes */}

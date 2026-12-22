@@ -68,3 +68,53 @@ a {
     ),
     #080e1c;
 }
+.dashboard-theme {
+  color-scheme: dark;
+
+  --workspace-bg: #080e1c;
+  --workspace-sidebar: #0d1424;
+  --workspace-surface: #101827;
+  --workspace-hover: #1e293b;
+
+  --workspace-border: #1e293b;
+  --workspace-border-hover: #475569;
+
+  --workspace-text: #f1f5f9;
+  --workspace-muted: #94a3b8;
+  --workspace-subtle: #8895a8;
+
+  --workspace-accent: #a5b4fc;
+  --workspace-blue: #60a5fa;
+  --workspace-success: #34d399;
+  --workspace-warning: #fbbf24;
+
+  background-color: var(--workspace-bg);
+  color: var(--workspace-text);
+}
+
+.dashboard-theme[data-theme="light"] {
+  color-scheme: light;
+
+  --workspace-bg: #f5f7fb;
+  --workspace-sidebar: #ffffff;
+  --workspace-surface: #ffffff;
+  --workspace-hover: #edf1f7;
+
+  --workspace-border: #e2e8f0;
+  --workspace-border-hover: #cbd5e1;
+
+  --workspace-text: #1e293b;
+  --workspace-muted: #64748b;
+  --workspace-subtle: #64748b;
+
+  --workspace-accent: #4f46e5;
+  --workspace-blue: #2563eb;
+  --workspace-success: #047857;
+  --workspace-warning: #b45309;
+}
+
+.dashboard-theme button:focus-visible,
+.dashboard-theme a:focus-visible {
+  outline: 2px solid #6366f1;
+  outline-offset: 3px;
+}
