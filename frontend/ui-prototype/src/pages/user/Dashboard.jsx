@@ -1,85 +1,228 @@
+import { Link } from "react-router-dom";
 
-import { useNavigate } from "react-router-dom";
-import { FileText, MessageSquare, LogOut, Clock } from "lucide-react";
+import {
+  FileText,
+  MessageSquare,
+  CircleCheck,
+  Activity,
+  CloudUpload,
+  ArrowUpRight,
+  BookOpen,
+} from "lucide-react";
+
 import useAuth from "../../hooks/useAuth";
-import toast from "react-hot-toast";
+
+const stats = [
+  {
+    label: "Total documents",
+    value: "—",
+    icon: FileText,
+    color: "bg-indigo-500/10 text-[var(--workspace-accent)]",
+  },
+  {
+    label: "Conversations",
+    value: "—",
+    icon: MessageSquare,
+    color: "bg-blue-500/10 text-[var(--workspace-blue)]",
+  },
+  {
+    label: "Ready to study",
+    value: "—",
+    icon: CircleCheck,
+    color: "bg-emerald-500/10 text-[var(--workspace-success)]",
+  },
+  {
+    label: "Recent activity",
+    value: "—",
+    icon: Activity,
+    color: "bg-amber-500/10 text-[var(--workspace-warning)]",
+  },
+];
+
+function StatCard({
+  label,
+  value,
+  icon: Icon,
+  color,
+}) {
+  return (
+    <article className="rounded-2xl border border-[var(--workspace-border)] bg-[var(--workspace-surface)] p-5 transition-colors hover:border-[var(--workspace-border-hover)]">
+
+      <div className={`mb-5 inline-flex rounded-xl p-3 ${color}`}>
+        <Icon size={22} />
+      </div>
+
+      <p className="text-sm font-medium text-[var(--workspace-muted)]">
+        {label}
+      </p>
+
+      <h3 className="mt-2 text-3xl font-semibold tracking-tight text-[var(--workspace-text)]">
+        {value}
+      </h3>
+
+    </article>
+  );
+}
 
 export default function Dashboard() {
-  const { user, logout } = useAuth();
-  const navigate = useNavigate();
+  const { user } = useAuth();
 
-  async function handleLogout() {
-    try {
-      await logout();
-      toast.success("Logged out successfully");
-    } catch {
-      toast.error("Session cleared");
-    } finally {
-      navigate("/login", { replace: true });
-    }
-  }
+  const hour = new Date().getHours();
+
+  const greeting =
+    hour < 12
+      ? "Good morning"
+      : hour < 17
+        ? "Good afternoon"
+        : "Good evening";
+
+  const firstName =
+    user?.name?.trim().split(" ")[0] || "there";
 
   return (
-    <div className="min-h-screen bg-[#080e1c] text-white">
-      <header className="flex items-center justify-between border-b border-slate-800 px-8 py-5">
-        <h1 className="text-2xl font-bold text-indigo-400">
-          IntelliStudy
-        </h1>
+    <div className="space-y-8">
 
-        <button
-          onClick={handleLogout}
-          className="flex items-center gap-2 rounded-lg bg-slate-800 px-4 py-2 hover:bg-red-600"
-        >
-          <LogOut size={18} />
-          Logout
-        </button>
-      </header>
+      {/* Personalized welcome */}
 
-      <main className="mx-auto max-w-7xl p-8">
-        <h2 className="text-3xl font-bold">
-          Welcome, {user?.name}
-        </h2>
+      <section className="flex flex-wrap items-end justify-between gap-4">
 
-        <p className="mt-2 text-slate-400">
-          Manage your documents and learning activities.
-        </p>
+        <div>
+          <h1 className="text-2xl font-semibold tracking-tight text-[var(--workspace-text)] md:text-3xl">
+            {greeting}, {firstName}
+          </h1>
 
-        <div className="mt-4 text-sm text-indigo-400">
-          Account role: {user?.role}
-        </div>
-
-        <div className="mt-8 grid gap-6 md:grid-cols-3">
-          <div className="rounded-xl border border-slate-800 bg-slate-900 p-6">
-            <FileText className="mb-4 text-indigo-400" size={28} />
-            <p className="text-slate-400">Total Documents</p>
-            <h3 className="mt-2 text-3xl font-bold">0</h3>
-          </div>
-
-          <div className="rounded-xl border border-slate-800 bg-slate-900 p-6">
-            <MessageSquare className="mb-4 text-blue-400" size={28} />
-            <p className="text-slate-400">Total Chats</p>
-            <h3 className="mt-2 text-3xl font-bold">0</h3>
-          </div>
-
-          <div className="rounded-xl border border-slate-800 bg-slate-900 p-6">
-            <Clock className="mb-4 text-emerald-400" size={28} />
-            <p className="text-slate-400">Recent Activity</p>
-            <h3 className="mt-2 text-3xl font-bold">0</h3>
-          </div>
-        </div>
-
-        <div className="mt-8 rounded-xl border border-slate-800 bg-slate-900 p-10 text-center">
-          <FileText size={45} className="mx-auto text-slate-500" />
-
-          <h3 className="mt-4 text-xl font-semibold">
-            Your learning workspace
-          </h3>
-
-          <p className="mt-2 text-slate-400">
-            Document upload and AI chat features are coming soon.
+          <p className="mt-2 text-sm text-[var(--workspace-muted)] md:text-base">
+            Pick up where you left off, or explore something new today.
           </p>
         </div>
-      </main>
+
+        <Link
+          to="/features"
+          className="flex items-center gap-2 text-sm font-medium text-[var(--workspace-accent)] hover:underline"
+        >
+          Explore features
+          <ArrowUpRight size={16} />
+        </Link>
+
+      </section>
+
+      {/* Dashboard statistics */}
+
+      <section>
+
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+          <h2 className="text-lg font-semibold">
+            Your learning at a glance
+          </h2>
+
+          <span className="text-xs text-[var(--workspace-muted)]">
+            Statistics not connected yet
+          </span>
+        </div>
+
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
+
+          {stats.map((stat) => (
+            <StatCard
+              key={stat.label}
+              {...stat}
+            />
+          ))}
+
+        </div>
+      </section>
+
+      {/* Main dashboard content */}
+
+      <div className="grid items-stretch gap-6 xl:grid-cols-[1.4fr_1fr]">
+
+        {/* Documents */}
+
+        <section className="flex flex-col overflow-hidden rounded-2xl border border-[var(--workspace-border)] bg-[var(--workspace-surface)]">
+
+          <div className="border-b border-[var(--workspace-border)] p-5">
+            <h2 className="text-lg font-semibold">
+              Your documents
+            </h2>
+
+            <p className="mt-1 text-sm text-[var(--workspace-muted)]">
+              Keep your learning materials in one place.
+            </p>
+          </div>
+
+          <div className="flex min-h-72 flex-1 flex-col items-center justify-center p-8 text-center">
+
+            <div className="mb-5 rounded-2xl border border-indigo-500/20 bg-indigo-500/10 p-4 text-[var(--workspace-accent)]">
+              <CloudUpload size={30} />
+            </div>
+
+            <h3 className="text-base font-semibold">
+              Your library starts here
+            </h3>
+
+            <p className="mt-2 max-w-xs text-sm leading-relaxed text-[var(--workspace-muted)]">
+              Once document upload is available, you can add PDFs,
+              organize study materials and ask questions about them.
+            </p>
+
+          </div>
+        </section>
+
+        {/* Recent conversations */}
+
+        <section className="flex flex-col overflow-hidden rounded-2xl border border-[var(--workspace-border)] bg-[var(--workspace-surface)]">
+
+          <div className="border-b border-[var(--workspace-border)] p-5">
+            <h2 className="text-lg font-semibold">
+              Recent conversations
+            </h2>
+
+            <p className="mt-1 text-sm text-[var(--workspace-muted)]">
+              Continue previous study sessions.
+            </p>
+          </div>
+
+          <div className="flex min-h-72 flex-1 flex-col items-center justify-center p-8 text-center">
+
+            <div className="mb-5 rounded-2xl bg-[var(--workspace-hover)] p-4 text-[var(--workspace-muted)]">
+              <MessageSquare size={30} />
+            </div>
+
+            <h3 className="text-base font-semibold">
+              No conversations yet
+            </h3>
+
+            <p className="mt-2 max-w-xs text-sm leading-relaxed text-[var(--workspace-muted)]">
+              Your study conversations will appear here when
+              the chat module is connected.
+            </p>
+
+          </div>
+        </section>
+
+      </div>
+
+      {/* Learning tip */}
+
+      <section className="flex items-start gap-4 rounded-2xl border border-indigo-500/15 bg-indigo-500/5 p-5">
+
+        <div className="shrink-0 rounded-xl bg-indigo-500/10 p-3 text-[var(--workspace-accent)]">
+          <BookOpen size={22} />
+        </div>
+
+        <div>
+          <h3 className="font-semibold text-[var(--workspace-accent)]">
+            A better way to study
+          </h3>
+
+          <p className="mt-1 text-sm leading-relaxed text-[var(--workspace-muted)]">
+            Break complex topics into smaller questions and review
+            supporting sources to build a deeper understanding.
+          </p>
+        </div>
+
+      </section>
+
     </div>
   );
 }

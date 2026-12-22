@@ -529,3 +529,36 @@ on Vercel for public demonstration and project review.
 **Milestone Status:** Frontend demo deployment completed.
 
 ---
+
+## Development Progress - 22 December 2026
+
+### Completed Work
+
+- Redesigned the USER dashboard with reusable layouts.
+- Implemented a responsive and collapsible sidebar.
+- Added personalized dashboard greetings and header.
+- Implemented persistent light and dark themes.
+- Developed multi-format document upload.
+- Implemented browser-based document storage using IndexedDB.
+- Created protected Mock REST APIs for document management.
+- Developed the document library with search, filtering,
+  sorting, download and delete controls.
+- Added upload validation, loading and error states,
+  and delete confirmation dialog.
+
+### Current Limitations
+
+- Actual document text extraction and RAG integration are pending.
+- File formats other than PDF require additional testing.
+- Duplicate detection across separate uploads is pending.
+- Dashboard statistics are not yet connected to document data.
+- File preview is pending.
+- Spring Boot and database integration are pending.
+
+### Next Development Session
+
+- Implement multi-format document preview.
+- Connect dynamic dashboard statistics.
+- Develop the AI chat workspace.
+- Implement conversation history.
+- Upgrade the ADMIN dashboard.
