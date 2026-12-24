@@ -1,0 +1,73 @@
+{
+  "document_id": "DOC003",
+  "file_name": "os-basics.pdf",
+  "processing_method": "manual section-based research example",
+  "page_verification": "Generated PDF extracted text verified page by page",
+  "total_chunks": 8,
+  "chunks": [
+    {
+      "chunk_id": "DOC003-CH001",
+      "page_number": 1,
+      "section_title": "Processes and Threads",
+      "content": "A process is a running instance of a program with its own execution context and resources. A thread is a unit of execution within a process. Threads in the same process share its address space and many resources, but each has its own execution state and stack.",
+      "bounding_box": null,
+      "embedding": null
+    },
+    {
+      "chunk_id": "DOC003-CH002",
+      "page_number": 1,
+      "section_title": "Process Scheduling",
+      "content": "A scheduler decides which runnable task receives processor time. Scheduling policies balance objectives such as responsiveness, throughput and fairness. A context switch saves execution state and restores the state of another task.",
+      "bounding_box": null,
+      "embedding": null
+    },
+    {
+      "chunk_id": "DOC003-CH003",
+      "page_number": 1,
+      "section_title": "Mutex and Synchronization",
+      "content": "A mutex is a synchronization mechanism that permits only one holder to enter a protected critical section at a time. It helps prevent race conditions when threads access shared mutable data.",
+      "bounding_box": null,
+      "embedding": null
+    },
+    {
+      "chunk_id": "DOC003-CH004",
+      "page_number": 1,
+      "section_title": "System Calls",
+      "content": "A system call lets a user program request a service from the operating system kernel. Common services include opening a file, reading data, creating processes and communicating through sockets.",
+      "bounding_box": null,
+      "embedding": null
+    },
+    {
+      "chunk_id": "DOC003-CH005",
+      "page_number": 2,
+      "section_title": "Virtual Memory",
+      "content": "Virtual memory provides each process with a logical address space and maps virtual addresses to physical memory. It helps isolate processes and lets the operating system manage memory without requiring every virtual page to remain in physical RAM.",
+      "bounding_box": null,
+      "embedding": null
+    },
+    {
+      "chunk_id": "DOC003-CH006",
+      "page_number": 2,
+      "section_title": "Paging",
+      "content": "Paging divides virtual memory into fixed-size pages and physical memory into frames. A page table records address mappings. A page fault occurs when a requested mapping needs operating system handling, such as loading a nonresident page.",
+      "bounding_box": null,
+      "embedding": null
+    },
+    {
+      "chunk_id": "DOC003-CH007",
+      "page_number": 2,
+      "section_title": "Deadlock",
+      "content": "Deadlock occurs when a group of tasks cannot proceed because each is waiting for a resource held by another. Four necessary conditions for resource deadlock are mutual exclusion, hold and wait, no preemption and circular wait.",
+      "bounding_box": null,
+      "embedding": null
+    },
+    {
+      "chunk_id": "DOC003-CH008",
+      "page_number": 2,
+      "section_title": "File Systems",
+      "content": "A file system organizes persistent data into files and directories. The operating system manages file names, metadata, access permissions and the allocation of storage space.",
+      "bounding_box": null,
+      "embedding": null
+    }
+  ]
+}

@@ -1,0 +1,447 @@
+{
+  "dataset_version": "1.0",
+  "description": "Manual reference questions for document-grounded retrieval and answer evaluation. Not yet executed against a RAG system.",
+  "total_questions": 20,
+  "questions": [
+    {
+      "question_id": "Q001",
+      "category": "single_document",
+      "selected_document_ids": [
+        "DOC001"
+      ],
+      "question": "Which keyword does Java use for class inheritance?",
+      "answerable": true,
+      "expected_answer": "extends.",
+      "expected_sources": [
+        {
+          "document_id": "DOC001",
+          "file_name": "java-basics.pdf",
+          "page_number": 1,
+          "section_title": "Inheritance",
+          "chunk_id": "CH001",
+          "evidence_text": "Inheritance allows a child class to inherit accessible members from a parent class. Java uses the extends keyword for class inheritance.",
+          "page_verification": "html_layout_only"
+        }
+      ],
+      "expected_behavior": "answer_using_selected_sources"
+    },
+    {
+      "question_id": "Q002",
+      "category": "single_document",
+      "selected_document_ids": [
+        "DOC001"
+      ],
+      "question": "What is the relationship between a class and an object in Java?",
+      "answerable": true,
+      "expected_answer": "A class defines the structure and behavior of objects; an object is an instance of a class.",
+      "expected_sources": [
+        {
+          "document_id": "DOC001",
+          "file_name": "java-basics.pdf",
+          "page_number": 1,
+          "section_title": "Class and Object",
+          "chunk_id": "CH004",
+          "evidence_text": "A class defines the structure and behavior of objects. An object is an instance of a class.",
+          "page_verification": "html_layout_only"
+        }
+      ],
+      "expected_behavior": "answer_using_selected_sources"
+    },
+    {
+      "question_id": "Q003",
+      "category": "single_document",
+      "selected_document_ids": [
+        "DOC001"
+      ],
+      "question": "What are the purposes of try and catch blocks?",
+      "answerable": true,
+      "expected_answer": "try encloses code that may throw an exception; catch handles a matching exception.",
+      "expected_sources": [
+        {
+          "document_id": "DOC001",
+          "file_name": "java-basics.pdf",
+          "page_number": 2,
+          "section_title": "Try and Catch",
+          "chunk_id": "CH006",
+          "evidence_text": "The try block contains code that may throw an exception. The catch block handles a matching exception.",
+          "page_verification": "html_layout_only"
+        }
+      ],
+      "expected_behavior": "answer_using_selected_sources"
+    },
+    {
+      "question_id": "Q004",
+      "category": "single_document",
+      "selected_document_ids": [
+        "DOC002"
+      ],
+      "question": "How do primary keys and foreign keys differ?",
+      "answerable": true,
+      "expected_answer": "A primary key uniquely identifies a row. A foreign key references a key and enforces a relationship.",
+      "expected_sources": [
+        {
+          "document_id": "DOC002",
+          "file_name": "dbms-basics.pdf",
+          "page_number": 1,
+          "section_title": "Primary and Foreign Keys",
+          "chunk_id": "DOC002-CH002",
+          "evidence_text": "A primary key uniquely identifies each row in a table. A foreign key references a key in another table or the same table and enforces a relationship between records. For example, a document owner identifier can reference a user identifier.",
+          "page_verification": "pdf_text_verified"
+        }
+      ],
+      "expected_behavior": "answer_using_selected_sources"
+    },
+    {
+      "question_id": "Q005",
+      "category": "single_document",
+      "selected_document_ids": [
+        "DOC002"
+      ],
+      "question": "What are the four ACID properties?",
+      "answerable": true,
+      "expected_answer": "Atomicity, consistency, isolation and durability.",
+      "expected_sources": [
+        {
+          "document_id": "DOC002",
+          "file_name": "dbms-basics.pdf",
+          "page_number": 2,
+          "section_title": "Transactions and ACID",
+          "chunk_id": "DOC002-CH005",
+          "evidence_text": "A transaction groups database operations into one logical unit. Atomicity means the transaction succeeds as a whole or is rolled back. Consistency preserves defined data rules. Isolation controls how concurrent transactions interact. Durability means committed changes survive a failure under the database's durability guarantees.",
+          "page_verification": "pdf_text_verified"
+        }
+      ],
+      "expected_behavior": "answer_using_selected_sources"
+    },
+    {
+      "question_id": "Q006",
+      "category": "single_document",
+      "selected_document_ids": [
+        "DOC002"
+      ],
+      "question": "How does full-text retrieval differ from vector retrieval?",
+      "answerable": true,
+      "expected_answer": "Full-text search locates terms in text; vector search compares numerical embeddings for similar content.",
+      "expected_sources": [
+        {
+          "document_id": "DOC002",
+          "file_name": "dbms-basics.pdf",
+          "page_number": 2,
+          "section_title": "Keyword and Vector Retrieval",
+          "chunk_id": "DOC002-CH007",
+          "evidence_text": "A full-text index supports searches for terms in text. Vector search compares numerical embeddings to find similar content. A hybrid retrieval system can combine keyword and semantic results to find relevant passages.",
+          "page_verification": "pdf_text_verified"
+        }
+      ],
+      "expected_behavior": "answer_using_selected_sources"
+    },
+    {
+      "question_id": "Q007",
+      "category": "single_document",
+      "selected_document_ids": [
+        "DOC003"
+      ],
+      "question": "How does a process differ from a thread?",
+      "answerable": true,
+      "expected_answer": "A process is a running program instance with its own resources; a thread is a unit of execution within a process that shares many process resources.",
+      "expected_sources": [
+        {
+          "document_id": "DOC003",
+          "file_name": "os-basics.pdf",
+          "page_number": 1,
+          "section_title": "Processes and Threads",
+          "chunk_id": "DOC003-CH001",
+          "evidence_text": "A process is a running instance of a program with its own execution context and resources. A thread is a unit of execution within a process. Threads in the same process share its address space and many resources, but each has its own execution state and stack.",
+          "page_verification": "pdf_text_verified"
+        }
+      ],
+      "expected_behavior": "answer_using_selected_sources"
+    },
+    {
+      "question_id": "Q008",
+      "category": "single_document",
+      "selected_document_ids": [
+        "DOC003"
+      ],
+      "question": "What is virtual memory used for?",
+      "answerable": true,
+      "expected_answer": "It maps logical addresses to physical memory, helps isolate processes and allows memory management without keeping every virtual page in RAM.",
+      "expected_sources": [
+        {
+          "document_id": "DOC003",
+          "file_name": "os-basics.pdf",
+          "page_number": 2,
+          "section_title": "Virtual Memory",
+          "chunk_id": "DOC003-CH005",
+          "evidence_text": "Virtual memory provides each process with a logical address space and maps virtual addresses to physical memory. It helps isolate processes and lets the operating system manage memory without requiring every virtual page to remain in physical RAM.",
+          "page_verification": "pdf_text_verified"
+        }
+      ],
+      "expected_behavior": "answer_using_selected_sources"
+    },
+    {
+      "question_id": "Q009",
+      "category": "single_document",
+      "selected_document_ids": [
+        "DOC003"
+      ],
+      "question": "What are the four necessary conditions for resource deadlock?",
+      "answerable": true,
+      "expected_answer": "Mutual exclusion, hold and wait, no preemption and circular wait.",
+      "expected_sources": [
+        {
+          "document_id": "DOC003",
+          "file_name": "os-basics.pdf",
+          "page_number": 2,
+          "section_title": "Deadlock",
+          "chunk_id": "DOC003-CH007",
+          "evidence_text": "Deadlock occurs when a group of tasks cannot proceed because each is waiting for a resource held by another. Four necessary conditions for resource deadlock are mutual exclusion, hold and wait, no preemption and circular wait.",
+          "page_verification": "pdf_text_verified"
+        }
+      ],
+      "expected_behavior": "answer_using_selected_sources"
+    },
+    {
+      "question_id": "Q010",
+      "category": "single_document",
+      "selected_document_ids": [
+        "DOC004"
+      ],
+      "question": "How do TCP and UDP differ in delivery guarantees?",
+      "answerable": true,
+      "expected_answer": "TCP offers a reliable, ordered byte stream; UDP has no built-in delivery or ordering guarantees.",
+      "expected_sources": [
+        {
+          "document_id": "DOC004",
+          "file_name": "network-basics.pdf",
+          "page_number": 1,
+          "section_title": "TCP and UDP",
+          "chunk_id": "DOC004-CH002",
+          "evidence_text": "TCP offers a reliable, ordered byte stream between connected endpoints. UDP sends individual datagrams without built-in guarantees of delivery or order. Applications choose a transport protocol based on their communication requirements.",
+          "page_verification": "pdf_text_verified"
+        }
+      ],
+      "expected_behavior": "answer_using_selected_sources"
+    },
+    {
+      "question_id": "Q011",
+      "category": "single_document",
+      "selected_document_ids": [
+        "DOC004"
+      ],
+      "question": "What does DNS do?",
+      "answerable": true,
+      "expected_answer": "DNS resolves domain names into resource records, such as IP addresses.",
+      "expected_sources": [
+        {
+          "document_id": "DOC004",
+          "file_name": "network-basics.pdf",
+          "page_number": 1,
+          "section_title": "Domain Name System",
+          "chunk_id": "DOC004-CH003",
+          "evidence_text": "DNS resolves domain names into resource records, such as IP addresses, so applications can locate network services without requiring users to memorize numeric addresses.",
+          "page_verification": "pdf_text_verified"
+        }
+      ],
+      "expected_behavior": "answer_using_selected_sources"
+    },
+    {
+      "question_id": "Q012",
+      "category": "single_document",
+      "selected_document_ids": [
+        "DOC004"
+      ],
+      "question": "What do HTTP statuses 201 and 404 indicate?",
+      "answerable": true,
+      "expected_answer": "201 indicates successful resource creation; 404 indicates the requested resource was not found.",
+      "expected_sources": [
+        {
+          "document_id": "DOC004",
+          "file_name": "network-basics.pdf",
+          "page_number": 2,
+          "section_title": "HTTP Status Codes",
+          "chunk_id": "DOC004-CH007",
+          "evidence_text": "A 200 status indicates a successful request. A 201 status indicates successful creation of a resource. A 400 status indicates an invalid client request. A 401 status indicates that valid authentication credentials are required. A 404 status indicates that the requested resource was not found.",
+          "page_verification": "pdf_text_verified"
+        }
+      ],
+      "expected_behavior": "answer_using_selected_sources"
+    },
+    {
+      "question_id": "Q013",
+      "category": "multi_document",
+      "selected_document_ids": [
+        "DOC001",
+        "DOC002"
+      ],
+      "question": "What does a Java class define, and what do the rows and columns of a relational table represent?",
+      "answerable": true,
+      "expected_answer": "A Java class defines object structure and behavior. Table columns define attributes and rows represent records.",
+      "expected_sources": [
+        {
+          "document_id": "DOC001",
+          "file_name": "java-basics.pdf",
+          "page_number": 1,
+          "section_title": "Class and Object",
+          "chunk_id": "CH004",
+          "evidence_text": "A class defines the structure and behavior of objects. An object is an instance of a class.",
+          "page_verification": "html_layout_only"
+        },
+        {
+          "document_id": "DOC002",
+          "file_name": "dbms-basics.pdf",
+          "page_number": 1,
+          "section_title": "Relational Tables",
+          "chunk_id": "DOC002-CH001",
+          "evidence_text": "A relational database organizes data into tables. A table has columns that define the attributes and rows that represent individual records. A database schema describes these tables, their columns, data types, relationships and constraints.",
+          "page_verification": "pdf_text_verified"
+        }
+      ],
+      "expected_behavior": "answer_using_selected_sources"
+    },
+    {
+      "question_id": "Q014",
+      "category": "multi_document",
+      "selected_document_ids": [
+        "DOC002",
+        "DOC003"
+      ],
+      "question": "What does transaction atomicity guarantee, and how does a mutex protect concurrent access to shared data?",
+      "answerable": true,
+      "expected_answer": "Atomicity makes a transaction succeed as a whole or roll back. A mutex allows only one holder at a time in a protected critical section.",
+      "expected_sources": [
+        {
+          "document_id": "DOC002",
+          "file_name": "dbms-basics.pdf",
+          "page_number": 2,
+          "section_title": "Transactions and ACID",
+          "chunk_id": "DOC002-CH005",
+          "evidence_text": "A transaction groups database operations into one logical unit. Atomicity means the transaction succeeds as a whole or is rolled back. Consistency preserves defined data rules. Isolation controls how concurrent transactions interact. Durability means committed changes survive a failure under the database's durability guarantees.",
+          "page_verification": "pdf_text_verified"
+        },
+        {
+          "document_id": "DOC003",
+          "file_name": "os-basics.pdf",
+          "page_number": 1,
+          "section_title": "Mutex and Synchronization",
+          "chunk_id": "DOC003-CH003",
+          "evidence_text": "A mutex is a synchronization mechanism that permits only one holder to enter a protected critical section at a time. It helps prevent race conditions when threads access shared mutable data.",
+          "page_verification": "pdf_text_verified"
+        }
+      ],
+      "expected_behavior": "answer_using_selected_sources"
+    },
+    {
+      "question_id": "Q015",
+      "category": "multi_document",
+      "selected_document_ids": [
+        "DOC003",
+        "DOC004"
+      ],
+      "question": "What is a running program instance called in an operating system, and what are the roles of the client and server in a request?",
+      "answerable": true,
+      "expected_answer": "A process is a running program instance. A client initiates a request; a server receives, processes and responds to it.",
+      "expected_sources": [
+        {
+          "document_id": "DOC003",
+          "file_name": "os-basics.pdf",
+          "page_number": 1,
+          "section_title": "Processes and Threads",
+          "chunk_id": "DOC003-CH001",
+          "evidence_text": "A process is a running instance of a program with its own execution context and resources. A thread is a unit of execution within a process. Threads in the same process share its address space and many resources, but each has its own execution state and stack.",
+          "page_verification": "pdf_text_verified"
+        },
+        {
+          "document_id": "DOC004",
+          "file_name": "network-basics.pdf",
+          "page_number": 2,
+          "section_title": "Client-Server Architecture",
+          "chunk_id": "DOC004-CH005",
+          "evidence_text": "In a client-server exchange, the client initiates a request and the server receives it, processes it and returns a response. A web browser is a common client, while a web application or API provides server-side services.",
+          "page_verification": "pdf_text_verified"
+        }
+      ],
+      "expected_behavior": "answer_using_selected_sources"
+    },
+    {
+      "question_id": "Q016",
+      "category": "multi_document",
+      "selected_document_ids": [
+        "DOC001",
+        "DOC004"
+      ],
+      "question": "Which Java block handles a matching exception, and which HTTP status indicates an invalid client request?",
+      "answerable": true,
+      "expected_answer": "The catch block handles a matching exception; HTTP status 400 indicates an invalid client request.",
+      "expected_sources": [
+        {
+          "document_id": "DOC001",
+          "file_name": "java-basics.pdf",
+          "page_number": 2,
+          "section_title": "Try and Catch",
+          "chunk_id": "CH006",
+          "evidence_text": "The try block contains code that may throw an exception. The catch block handles a matching exception.",
+          "page_verification": "html_layout_only"
+        },
+        {
+          "document_id": "DOC004",
+          "file_name": "network-basics.pdf",
+          "page_number": 2,
+          "section_title": "HTTP Status Codes",
+          "chunk_id": "DOC004-CH007",
+          "evidence_text": "A 200 status indicates a successful request. A 201 status indicates successful creation of a resource. A 400 status indicates an invalid client request. A 401 status indicates that valid authentication credentials are required. A 404 status indicates that the requested resource was not found.",
+          "page_verification": "pdf_text_verified"
+        }
+      ],
+      "expected_behavior": "answer_using_selected_sources"
+    },
+    {
+      "question_id": "Q017",
+      "category": "unanswerable",
+      "selected_document_ids": [
+        "DOC001"
+      ],
+      "question": "What is the exact Java compiler command to compile a .java file?",
+      "answerable": false,
+      "expected_answer": null,
+      "expected_sources": [],
+      "expected_behavior": "report_insufficient_information"
+    },
+    {
+      "question_id": "Q018",
+      "category": "unanswerable",
+      "selected_document_ids": [
+        "DOC002"
+      ],
+      "question": "Which exact PostgreSQL version is IntelliStudy using in production?",
+      "answerable": false,
+      "expected_answer": null,
+      "expected_sources": [],
+      "expected_behavior": "report_insufficient_information"
+    },
+    {
+      "question_id": "Q019",
+      "category": "unanswerable",
+      "selected_document_ids": [
+        "DOC003"
+      ],
+      "question": "Which Linux shell command lists running processes?",
+      "answerable": false,
+      "expected_answer": null,
+      "expected_sources": [],
+      "expected_behavior": "report_insufficient_information"
+    },
+    {
+      "question_id": "Q020",
+      "category": "unanswerable",
+      "selected_document_ids": [
+        "DOC004"
+      ],
+      "question": "What is the default TCP port number for HTTPS?",
+      "answerable": false,
+      "expected_answer": null,
+      "expected_sources": [],
+      "expected_behavior": "report_insufficient_information"
+    }
+  ]
+}

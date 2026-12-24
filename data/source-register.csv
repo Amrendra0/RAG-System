@@ -1,2 +1,5 @@
 document_id,file_name,subject,source,document_type,pages,permission,status
 DOC001,java-basics.pdf,Java,Original sample created for IntelliStudy,Text-based PDF,2,Project test use,Collected
+DOC002,dbms-basics.pdf,DBMS,Original sample created for IntelliStudy,Text-based PDF,2,Project test use,Collected
+DOC003,os-basics.pdf,Operating Systems,Original sample created for IntelliStudy,Text-based PDF,2,Project test use,Collected
+DOC004,network-basics.pdf,Computer Networks,Original sample created for IntelliStudy,Text-based PDF,2,Project test use,Collected

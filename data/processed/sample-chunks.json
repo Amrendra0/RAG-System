@@ -1,10 +1,26 @@
-
 {
   "document_id": "DOC001",
   "file_name": "java-basics.pdf",
-  "processing_method": "manual research example",
-  "total_chunks": 2,
+  "processing_method": "manual section-based research example",
+  "page_verification": "HTML source matched; actual local Java PDF pagination needs verification",
+  "total_chunks": 7,
   "chunks": [
+    {
+      "chunk_id": "CH003",
+      "page_number": 1,
+      "section_title": "Introduction to Java",
+      "content": "Java is a general-purpose programming language. Java programs are compiled into bytecode, which can execute on a compatible Java Virtual Machine.",
+      "bounding_box": null,
+      "embedding": null
+    },
+    {
+      "chunk_id": "CH004",
+      "page_number": 1,
+      "section_title": "Class and Object",
+      "content": "A class defines the structure and behavior of objects. An object is an instance of a class.",
+      "bounding_box": null,
+      "embedding": null
+    },
     {
       "chunk_id": "CH001",
       "page_number": 1,
@@ -14,10 +30,34 @@
       "embedding": null
     },
     {
+      "chunk_id": "CH005",
+      "page_number": 1,
+      "section_title": "Polymorphism",
+      "content": "Polymorphism allows a common interface or method operation to exhibit different behavior depending on the implementation.",
+      "bounding_box": null,
+      "embedding": null
+    },
+    {
       "chunk_id": "CH002",
       "page_number": 2,
       "section_title": "Exception",
       "content": "An exception is an event that disrupts the normal flow of program execution.",
+      "bounding_box": null,
+      "embedding": null
+    },
+    {
+      "chunk_id": "CH006",
+      "page_number": 2,
+      "section_title": "Try and Catch",
+      "content": "The try block contains code that may throw an exception. The catch block handles a matching exception.",
+      "bounding_box": null,
+      "embedding": null
+    },
+    {
+      "chunk_id": "CH007",
+      "page_number": 2,
+      "section_title": "Finally",
+      "content": "The finally block is generally executed after the try and catch blocks, whether an exception occurs or not.",
       "bounding_box": null,
       "embedding": null
     }
