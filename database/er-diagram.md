@@ -62,3 +62,38 @@ page rotation and zoom.
 - Database deletion must be coordinated with physical
   file deletion and retained chat content.
 - Database execution and testing are pending.
+
+## Schema Updates
+
+### User Accounts
+
+- Added role with USER and ADMIN values.
+- Added status with ACTIVE and DISABLED values.
+- Added email normalization constraint.
+
+### Document Versions
+
+- Added MIME type.
+- Made file size mandatory.
+- Updated processing statuses to UPLOADED,
+  PROCESSING, READY and FAILED.
+
+### Conversations
+
+- Added updated_at to support recent conversation
+  ordering and conversation activity.
+
+### Indexing
+
+- Added document owner and upload-time index.
+- Added user and conversation update-time index.
+- Improved message chronological retrieval index.
+- Added indexes for reverse document and source mappings.
+
+### Design Status
+
+The existing 13-table entity relationships remain unchanged.
+
+Embedding dimension, database execution, physical file
+deletion and source citation retention require further
+validation before backend integration.
