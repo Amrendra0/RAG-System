@@ -1,0 +1,73 @@
+{
+  "document_id": "DOC004",
+  "file_name": "network-basics.pdf",
+  "processing_method": "manual section-based research example",
+  "page_verification": "Generated PDF extracted text verified page by page",
+  "total_chunks": 8,
+  "chunks": [
+    {
+      "chunk_id": "DOC004-CH001",
+      "page_number": 1,
+      "section_title": "IP Addresses",
+      "content": "An IP address identifies an interface on an IP network. Routers use destination addresses and routing information to forward packets between networks. Transport protocols build communication services on top of IP.",
+      "bounding_box": null,
+      "embedding": null
+    },
+    {
+      "chunk_id": "DOC004-CH002",
+      "page_number": 1,
+      "section_title": "TCP and UDP",
+      "content": "TCP offers a reliable, ordered byte stream between connected endpoints. UDP sends individual datagrams without built-in guarantees of delivery or order. Applications choose a transport protocol based on their communication requirements.",
+      "bounding_box": null,
+      "embedding": null
+    },
+    {
+      "chunk_id": "DOC004-CH003",
+      "page_number": 1,
+      "section_title": "Domain Name System",
+      "content": "DNS resolves domain names into resource records, such as IP addresses, so applications can locate network services without requiring users to memorize numeric addresses.",
+      "bounding_box": null,
+      "embedding": null
+    },
+    {
+      "chunk_id": "DOC004-CH004",
+      "page_number": 1,
+      "section_title": "HTTP and HTTPS",
+      "content": "HTTP is an application-layer protocol for exchanging requests and responses. HTTPS uses TLS to protect HTTP communications in transit when correctly configured and authenticated.",
+      "bounding_box": null,
+      "embedding": null
+    },
+    {
+      "chunk_id": "DOC004-CH005",
+      "page_number": 2,
+      "section_title": "Client-Server Architecture",
+      "content": "In a client-server exchange, the client initiates a request and the server receives it, processes it and returns a response. A web browser is a common client, while a web application or API provides server-side services.",
+      "bounding_box": null,
+      "embedding": null
+    },
+    {
+      "chunk_id": "DOC004-CH006",
+      "page_number": 2,
+      "section_title": "REST APIs",
+      "content": "A REST-style web API exposes resources through URLs and HTTP operations. GET retrieves a resource, POST commonly creates a resource, PUT replaces a resource representation and DELETE requests resource removal.",
+      "bounding_box": null,
+      "embedding": null
+    },
+    {
+      "chunk_id": "DOC004-CH007",
+      "page_number": 2,
+      "section_title": "HTTP Status Codes",
+      "content": "A 200 status indicates a successful request. A 201 status indicates successful creation of a resource. A 400 status indicates an invalid client request. A 401 status indicates that valid authentication credentials are required. A 404 status indicates that the requested resource was not found.",
+      "bounding_box": null,
+      "embedding": null
+    },
+    {
+      "chunk_id": "DOC004-CH008",
+      "page_number": 2,
+      "section_title": "Application Data",
+      "content": "Network applications frequently exchange structured data such as JSON. The sender and receiver must agree on the expected data format so that each side can interpret the request or response correctly.",
+      "bounding_box": null,
+      "embedding": null
+    }
+  ]
+}

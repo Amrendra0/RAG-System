@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Computer Network Fundamentals</title>
+<style>
+@page { size: A4; margin: 17mm; }
+body { font-family: Arial, sans-serif; line-height: 1.6; color: #334155; }
+h1, h2 { color: #17365d; }
+h1 { font-size: 26px; }
+h2 { font-size: 17px; margin-top: 24px; }
+h3 { font-size: 16px; color: #64748b; font-weight: normal; }
+.page + .page { break-before: page; }
+</style>
+</head>
+<body>
+<section class="page"><h1>Computer Network Fundamentals</h1><h3>Communication protocols</h3>
+<h2>IP Addresses</h2>
+<p>An IP address identifies an interface on an IP network. Routers use destination addresses and routing information to forward packets between networks. Transport protocols build communication services on top of IP.</p>
+<h2>TCP and UDP</h2>
+<p>TCP offers a reliable, ordered byte stream between connected endpoints. UDP sends individual datagrams without built-in guarantees of delivery or order. Applications choose a transport protocol based on their communication requirements.</p>
+<h2>Domain Name System</h2>
+<p>DNS resolves domain names into resource records, such as IP addresses, so applications can locate network services without requiring users to memorize numeric addresses.</p>
+<h2>HTTP and HTTPS</h2>
+<p>HTTP is an application-layer protocol for exchanging requests and responses. HTTPS uses TLS to protect HTTP communications in transit when correctly configured and authenticated.</p></section>
+<section class="page"><h1>Computer Network Fundamentals</h1><h3>Web APIs and network applications</h3>
+<h2>Client-Server Architecture</h2>
+<p>In a client-server exchange, the client initiates a request and the server receives it, processes it and returns a response. A web browser is a common client, while a web application or API provides server-side services.</p>
+<h2>REST APIs</h2>
+<p>A REST-style web API exposes resources through URLs and HTTP operations. GET retrieves a resource, POST commonly creates a resource, PUT replaces a resource representation and DELETE requests resource removal.</p>
+<h2>HTTP Status Codes</h2>
+<p>A 200 status indicates a successful request. A 201 status indicates successful creation of a resource. A 400 status indicates an invalid client request. A 401 status indicates that valid authentication credentials are required. A 404 status indicates that the requested resource was not found.</p>
+<h2>Application Data</h2>
+<p>Network applications frequently exchange structured data such as JSON. The sender and receiver must agree on the expected data format so that each side can interpret the request or response correctly.</p></section>
+</body>
+</html>

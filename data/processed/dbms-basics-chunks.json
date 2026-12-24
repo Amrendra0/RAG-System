@@ -1,0 +1,73 @@
+{
+  "document_id": "DOC002",
+  "file_name": "dbms-basics.pdf",
+  "processing_method": "manual section-based research example",
+  "page_verification": "Generated PDF extracted text verified page by page",
+  "total_chunks": 8,
+  "chunks": [
+    {
+      "chunk_id": "DOC002-CH001",
+      "page_number": 1,
+      "section_title": "Relational Tables",
+      "content": "A relational database organizes data into tables. A table has columns that define the attributes and rows that represent individual records. A database schema describes these tables, their columns, data types, relationships and constraints.",
+      "bounding_box": null,
+      "embedding": null
+    },
+    {
+      "chunk_id": "DOC002-CH002",
+      "page_number": 1,
+      "section_title": "Primary and Foreign Keys",
+      "content": "A primary key uniquely identifies each row in a table. A foreign key references a key in another table or the same table and enforces a relationship between records. For example, a document owner identifier can reference a user identifier.",
+      "bounding_box": null,
+      "embedding": null
+    },
+    {
+      "chunk_id": "DOC002-CH003",
+      "page_number": 1,
+      "section_title": "Normalization",
+      "content": "Normalization organizes relational tables to reduce avoidable duplication and update anomalies. Data that belongs to a separate entity can be stored in a related table instead of being repeated across many records.",
+      "bounding_box": null,
+      "embedding": null
+    },
+    {
+      "chunk_id": "DOC002-CH004",
+      "page_number": 1,
+      "section_title": "SQL Operations",
+      "content": "SQL is used to define and manipulate relational data. SELECT retrieves rows, INSERT adds rows, UPDATE modifies existing rows and DELETE removes rows that match the specified condition.",
+      "bounding_box": null,
+      "embedding": null
+    },
+    {
+      "chunk_id": "DOC002-CH005",
+      "page_number": 2,
+      "section_title": "Transactions and ACID",
+      "content": "A transaction groups database operations into one logical unit. Atomicity means the transaction succeeds as a whole or is rolled back. Consistency preserves defined data rules. Isolation controls how concurrent transactions interact. Durability means committed changes survive a failure under the database's durability guarantees.",
+      "bounding_box": null,
+      "embedding": null
+    },
+    {
+      "chunk_id": "DOC002-CH006",
+      "page_number": 2,
+      "section_title": "Indexes",
+      "content": "An index provides an additional access path to data. It can improve query performance but requires storage and maintenance when records change. Indexes should be selected based on actual query patterns rather than added to every column.",
+      "bounding_box": null,
+      "embedding": null
+    },
+    {
+      "chunk_id": "DOC002-CH007",
+      "page_number": 2,
+      "section_title": "Keyword and Vector Retrieval",
+      "content": "A full-text index supports searches for terms in text. Vector search compares numerical embeddings to find similar content. A hybrid retrieval system can combine keyword and semantic results to find relevant passages.",
+      "bounding_box": null,
+      "embedding": null
+    },
+    {
+      "chunk_id": "DOC002-CH008",
+      "page_number": 2,
+      "section_title": "Database Design and Access",
+      "content": "A well-designed database uses constraints to protect data integrity. Application-level authorization must also verify whether the requesting user is allowed to access a document or other record.",
+      "bounding_box": null,
+      "embedding": null
+    }
+  ]
+}

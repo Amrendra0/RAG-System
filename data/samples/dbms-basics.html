@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Database Management Systems</title>
+<style>
+@page { size: A4; margin: 17mm; }
+body { font-family: Arial, sans-serif; line-height: 1.6; color: #334155; }
+h1, h2 { color: #17365d; }
+h1 { font-size: 26px; }
+h2 { font-size: 17px; margin-top: 24px; }
+h3 { font-size: 16px; color: #64748b; font-weight: normal; }
+.page + .page { break-before: page; }
+</style>
+</head>
+<body>
+<section class="page"><h1>Database Management Systems</h1><h3>Relational databases</h3>
+<h2>Relational Tables</h2>
+<p>A relational database organizes data into tables. A table has columns that define the attributes and rows that represent individual records. A database schema describes these tables, their columns, data types, relationships and constraints.</p>
+<h2>Primary and Foreign Keys</h2>
+<p>A primary key uniquely identifies each row in a table. A foreign key references a key in another table or the same table and enforces a relationship between records. For example, a document owner identifier can reference a user identifier.</p>
+<h2>Normalization</h2>
+<p>Normalization organizes relational tables to reduce avoidable duplication and update anomalies. Data that belongs to a separate entity can be stored in a related table instead of being repeated across many records.</p>
+<h2>SQL Operations</h2>
+<p>SQL is used to define and manipulate relational data. SELECT retrieves rows, INSERT adds rows, UPDATE modifies existing rows and DELETE removes rows that match the specified condition.</p></section>
+<section class="page"><h1>Database Management Systems</h1><h3>Transactions and retrieval</h3>
+<h2>Transactions and ACID</h2>
+<p>A transaction groups database operations into one logical unit. Atomicity means the transaction succeeds as a whole or is rolled back. Consistency preserves defined data rules. Isolation controls how concurrent transactions interact. Durability means committed changes survive a failure under the database&#x27;s durability guarantees.</p>
+<h2>Indexes</h2>
+<p>An index provides an additional access path to data. It can improve query performance but requires storage and maintenance when records change. Indexes should be selected based on actual query patterns rather than added to every column.</p>
+<h2>Keyword and Vector Retrieval</h2>
+<p>A full-text index supports searches for terms in text. Vector search compares numerical embeddings to find similar content. A hybrid retrieval system can combine keyword and semantic results to find relevant passages.</p>
+<h2>Database Design and Access</h2>
+<p>A well-designed database uses constraints to protect data integrity. Application-level authorization must also verify whether the requesting user is allowed to access a document or other record.</p></section>
+</body>
+</html>
