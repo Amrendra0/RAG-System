@@ -599,16 +599,92 @@ on Vercel for public demonstration and project review.
 - Separated the PDF viewer from the initial application bundle.
 - Successfully completed production build.
 
-### Pending Tasks
-- Spring Boot backend integration.
-- PostgreSQL and pgvector configuration.
-- Automated PDF text extraction.
-- Embedding generation and retrieval.
-- Actual RAG-based question answering and source citations.
-- Dataset validation and RAG evaluation.
-- Further PDF bundle-size optimization.
+#### 7. Hybrid Database Design
 
-### Current Status
-The application is a frontend prototype with mock APIs
-and browser-based storage. Production backend services
-and actual AI processing are not integrated yet.
+- Refined the PostgreSQL and pgvector database schema.
+- Added USER and ADMIN account role support.
+- Added account status management.
+- Improved document metadata and processing status.
+- Refined database constraints and indexes.
+- Updated the ER diagram.
+- Documented database architecture and design decisions.
+- Retained support for keyword and vector retrieval.
+- Documented optional HNSW indexing.
+
+The database schema is designed but has not yet
+been executed or validated against PostgreSQL.
+
+#### 8. Dataset Preparation
+
+- Prepared four educational PDF documents:
+  - Java Fundamentals
+  - Database Management Systems
+  - Operating System Fundamentals
+  - Computer Network Fundamentals
+- Prepared 31 manual reference chunks.
+- Updated the dataset source register.
+- Added editable HTML source documents.
+- Documented dataset structure and limitations.
+- Configured Git to handle PDFs as binary files.
+
+#### 9. RAG Evaluation Dataset
+
+- Prepared 20 reference evaluation questions.
+- Added 12 single-document questions.
+- Added 4 multiple-document questions.
+- Added 4 unanswerable questions.
+- included expected answers and source references
+  for supported questions.
+- Defined expected behavior for unsupported questions.
+
+The evaluation dataset is prepared but has not
+been executed against an actual RAG system.
+
+#### 10. Git and Code Quality
+
+- Successfully completed ESLint verification.
+- Successfully completed the frontend production build.
+- Resolved Git PDF binary classification issues.
+- Committed database and dataset improvements.
+- Pushed changes to the personal repository.
+- Submitted changes to the team repository through
+  pull requests.
+
+The PDF viewer bundle-size warning remains a
+non-blocking optimization task.
+
+---
+
+## Current Assignment Summary - 24 December 2026
+
+| Assigned Task | Status |
+|---|---|
+| Mock API development | Completed in prototype |
+| Multiple PDF support | Completed in prototype |
+| Professional UI design | Completed |
+| USER and ADMIN dashboards | Completed in prototype |
+| Authentication and role-based routing | Completed in prototype |
+| Chat interface and conversation history | Completed using mock APIs |
+| Learning analytics | Completed using mock data |
+| Hybrid database schema | Designed |
+| ER diagram | Updated |
+| Starter dataset | Prepared |
+| Manual reference chunks | 31 prepared |
+| RAG evaluation questions | 20 prepared |
+| Git commits and pull requests | Submitted |
+
+### Current Assignment Outcome
+
+The assigned frontend prototype, mock API,
+database design and dataset preparation tasks
+have been completed and submitted for review.
+
+Database execution, production backend integration,
+automated document processing, embedding generation
+and actual RAG evaluation remain pending.
+
+The page references in the existing Java PDF
+require local verification.
+
+Further implementation will proceed according
+to mentor feedback and the next assigned milestone.
