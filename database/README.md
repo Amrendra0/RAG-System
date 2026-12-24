@@ -126,7 +126,7 @@ Analytics can be calculated from existing tables.
 
 A separate analytics table is not required at this stage.
 
-## Changes from Version 1
+## Updated 
 
 - Added USER and ADMIN roles.
 - Added account activation status.
