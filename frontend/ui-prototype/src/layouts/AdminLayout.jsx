@@ -1,146 +1,131 @@
-import { Link, Outlet } from "react-router-dom";
-import {
-  ArrowLeft,
-  Files,
-  MessageSquare,
-  ChartNoAxesColumn,
-  Users,
-  ShieldCheck,
-} from "lucide-react";
+import { Outlet, useNavigate } from "react-router-dom";
+import { Moon, Sun } from "lucide-react";
+import toast from "react-hot-toast";
 
-import Logo from "../components/common/Logo";
+import AdminSidebar from "../components/layout/AdminSidebar";
 
-const features = [
-  {
-    icon: Files,
-    title: "Document management",
-    description: "Upload, organize and preview your learning documents.",
-  },
-  {
-    icon: MessageSquare,
-    title: "Learning conversations",
-    description: "Manage document-based conversations and chat history.",
-  },
-  {
-    icon: ChartNoAxesColumn,
-    title: "Activity overview",
-    description: "Track your documents and learning activity.",
-  },
-];
+import useAuth from "../hooks/useAuth";
+import useTheme from "../hooks/useTheme";
 
-export default function AuthLayout() {
+export default function AdminLayout() {
+  const { user, logout } = useAuth();
+  const { theme, toggleTheme } = useTheme();
+
+  const navigate = useNavigate();
+
+  const name = user?.name || "Administrator";
+
+  const initials = name
+    .trim()
+    .split(/\s+/)
+    .slice(0, 2)
+    .map((word) => word.charAt(0))
+    .join("")
+    .toUpperCase();
+
+  const today = new Date().toLocaleDateString("en-IN", {
+    weekday: "long",
+    day: "numeric",
+    month: "short",
+  });
+
+  async function handleLogout() {
+    try {
+      await logout();
+
+      toast.success("Logged out successfully");
+
+      navigate("/login", { replace: true });
+    } catch {
+      toast.error("Unable to sign out. Please try again.");
+    }
+  }
+
   return (
-    <div className="grid min-h-screen bg-[#080e1c] text-slate-100 lg:grid-cols-[42%_58%]">
+    <div
+      data-theme={theme}
+      className="dashboard-theme flex min-h-screen flex-col transition-colors duration-200 lg:flex-row"
+    >
+      {/* Sidebar */}
 
-      {/* Platform information */}
-      <aside className="hidden flex-col justify-between border-r border-slate-800 bg-gradient-to-br from-indigo-950/50 via-slate-900 to-[#080e1c] px-10 py-8 lg:flex xl:px-14">
+      <AdminSidebar onLogout={handleLogout} />
 
-        <Logo />
+      {/* Main workspace */}
 
-        <div className="max-w-md py-10">
+      <div className="min-w-0 flex-1">
 
-          <h2 className="text-3xl font-bold leading-tight text-white xl:text-4xl">
-            Your learning workspace
-          </h2>
+        {/* Header */}
 
-          <p className="mt-4 leading-relaxed text-slate-400">
-            Organize your study materials, manage conversations
-            and keep track of your learning activity in one place.
-          </p>
+        <header className="sticky top-0 z-30 flex items-center justify-between gap-4 border-b border-[var(--workspace-border)] bg-[var(--workspace-surface)] px-4 py-4 sm:px-6 lg:px-8">
 
-          <div className="mt-8 space-y-6">
-            {features.map((feature) => {
-              const Icon = feature.icon;
+          <div>
+            <h2 className="font-semibold">
+              Administration
+            </h2>
 
-              return (
-                <div key={feature.title} className="flex gap-4">
-
-                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-indigo-500/10 text-indigo-400">
-                    <Icon size={22} />
-                  </div>
-
-                  <div>
-                    <h3 className="font-medium text-slate-100">
-                      {feature.title}
-                    </h3>
-
-                    <p className="mt-1 text-sm leading-relaxed text-slate-400">
-                      {feature.description}
-                    </p>
-                  </div>
-
-                </div>
-              );
-            })}
+            <p className="mt-1 text-xs text-[var(--workspace-muted)]">
+              {today}
+            </p>
           </div>
 
-          {/* Account roles */}
-          <div className="mt-8 space-y-4 border-t border-slate-800 pt-6">
+          <div className="flex items-center gap-3 sm:gap-4">
+
+            {/* Theme toggle */}
+
+            <button
+              type="button"
+              onClick={toggleTheme}
+              aria-label={
+                theme === "dark"
+                  ? "Switch to light theme"
+                  : "Switch to dark theme"
+              }
+              title={
+                theme === "dark"
+                  ? "Switch to light theme"
+                  : "Switch to dark theme"
+              }
+              className="flex h-10 w-10 items-center justify-center rounded-xl border border-[var(--workspace-border)] text-[var(--workspace-muted)] transition-colors hover:bg-[var(--workspace-hover)]"
+            >
+              {theme === "dark" ? (
+                <Sun size={20} />
+              ) : (
+                <Moon size={20} />
+              )}
+            </button>
+
+            <div className="hidden h-8 w-px bg-[var(--workspace-border)] sm:block" />
+
+            {/* Administrator account */}
 
             <div className="flex items-center gap-3">
-              <Users size={19} className="shrink-0 text-indigo-400" />
 
-              <p className="text-sm text-slate-400">
-                <span className="font-medium text-slate-200">
-                  User:
-                </span>{" "}
-                Documents, conversations and analytics.
-              </p>
-            </div>
+              <div className="hidden text-right sm:block">
+                <p className="text-sm font-semibold">
+                  {name}
+                </p>
 
-            <div className="flex items-center gap-3">
-              <ShieldCheck
-                size={19}
-                className="shrink-0 text-emerald-400"
-              />
+                <p className="mt-1 text-xs text-[var(--workspace-muted)]">
+                  Admin account
+                </p>
+              </div>
 
-              <p className="text-sm text-slate-400">
-                <span className="font-medium text-slate-200">
-                  Admin:
-                </span>{" "}
-                Account management and platform overview.
-              </p>
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-indigo-500/10 text-sm font-semibold text-[var(--workspace-accent)]">
+                {initials}
+              </div>
+
             </div>
 
           </div>
-
-        </div>
-
-        <p className="text-xs text-slate-500">
-          © {new Date().getFullYear()} IntelliStudy
-        </p>
-
-      </aside>
-
-      {/* Authentication section */}
-      <section className="flex min-h-screen flex-col px-5 py-6 sm:px-10">
-
-        <header className="flex items-center justify-between gap-4">
-
-          <div className="lg:hidden">
-            <Logo />
-          </div>
-
-          <Link
-            to="/"
-            className="ml-auto flex items-center gap-2 rounded-lg px-3 py-2 text-sm text-slate-400 transition hover:bg-slate-800 hover:text-white"
-          >
-            <ArrowLeft size={17} />
-            Back to home
-          </Link>
-
         </header>
 
-        <main className="flex flex-1 items-center justify-center py-6">
+        {/* Page content */}
 
-          <div className="w-full max-w-md">
-            <Outlet />
-          </div>
-
+        <main className="mx-auto w-full max-w-[1600px] p-4 sm:p-6 lg:p-8">
+          <Outlet />
         </main>
 
-      </section>
-
+      </div>
     </div>
   );
 }
